@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b16">
+<meta name="description" content="Одна маленькая точка входа в большое приключение.">
+<title>Секретный проект</title>
+<style>
+:root{color-scheme:dark;--bg:#090b16;--panel:#12172a;--ink:#f4f3ff;--muted:#a4abc6;--gold:#f4c875;--red:#ff5364;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#28315d 0,transparent 55%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;opacity:.6;background-image:radial-gradient(2px 2px at 20px 30px,#fff9 45%,transparent),radial-gradient(1px 1px at 90px 80px,#f4c875aa 45%,transparent),radial-gradient(1px 1px at 160px 130px,#fff8 45%,transparent);background-size:220px 190px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}
+main{width:min(100% - 32px,980px);margin:auto;position:relative}.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0;color:var(--muted);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}.sig{color:var(--gold);font-weight:800}.pill{border:1px solid var(--line);border-radius:99px;padding:8px 12px}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:50px 0 75px}.eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:800}.orb{width:112px;height:112px;border-radius:50%;margin:0 auto 30px;background:radial-gradient(circle at 35% 30%,#fff,#f4c875 12%,#a64b65 42%,#29234e 72%);box-shadow:0 0 35px #f4c87555,0 0 110px #a64b6555;animation:float 5s ease-in-out infinite;position:relative}.orb:after{content:"";position:absolute;inset:-12px;border:1px solid #f4c87555;border-radius:50%;transform:rotateX(68deg) rotate(-20deg)}h1{font-size:clamp(2.6rem,9vw,6.4rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 20px}.gradient{background:linear-gradient(100deg,#fff 10%,#f4c875 48%,#ff7183 90%);color:transparent;background-clip:text}.lead{max-width:590px;margin:0 auto;color:var(--muted);font-size:clamp(1rem,2.5vw,1.2rem);line-height:1.7}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}.btn{border:0;border-radius:14px;padding:15px 22px;font-weight:800;font-size:.95rem;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-3px)}.primary{color:#171321;background:linear-gradient(110deg,#f4c875,#ff9a8b);box-shadow:0 10px 35px #f4c87530}.ghost{color:var(--ink);background:#ffffff0b;border:1px solid var(--line)}
+.section{padding:54px 0}.section h2{font-size:clamp(1.8rem,5vw,3rem);letter-spacing:-.04em;margin:10px 0}.sub{color:var(--muted);line-height:1.65;max-width:620px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.tile{background:linear-gradient(145deg,#ffffff0c,#ffffff04);border:1px solid var(--line);border-radius:22px;padding:22px;min-height:180px;position:relative;overflow:hidden}.tile:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:var(--glow,#f4c875);filter:blur(75px);opacity:.13;right:-40px;bottom:-50px}.num{font-size:.72rem;color:var(--gold);letter-spacing:.18em}.tile h3{margin:18px 0 8px;font-size:1.2rem}.tile p{margin:0;color:var(--muted);line-height:1.55;font-size:.92rem}
+.panel{background:linear-gradient(135deg,#171d36,#111426);border:1px solid #ffffff20;border-radius:28px;padding:clamp(22px,5vw,42px);margin:20px 0 70px;text-align:center}.panel h2{margin:10px 0}.progress{height:5px;background:#ffffff16;border-radius:9px;overflow:hidden;margin:24px auto;max-width:360px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--red));transition:width 1s}.reveal{display:none;margin:24px auto 0;max-width:600px;color:#f4e9d0;line-height:1.8}.reveal.show{display:block;animation:appear .7s ease both}.footer{padding:24px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#78809d;font-size:.8rem}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f4c875;color:#171321;padding:12px 18px;border-radius:99px;font-weight:800;transition:.3s;white-space:nowrap}#toast.on{opacity:1;transform:translate(-50%,0)}
+@keyframes float{50%{transform:translateY(-12px)}}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.tile{min-height:145px}.top{font-size:.65rem}.hero{min-height:75vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+<header class="top"><span class="sig">✦ PRIVATE TRANSMISSION</span><span class="pill">ДОСТУП: 01 / 01</span></header>
+<section class="hero">
+<div>
+<div class="orb" aria-hidden="true"></div>
+<div class="eyebrow">сообщение из будущего</div>
+<h1>ТВОЯ ИСТОРИЯ.<br><span class="gradient">СЛЕДУЮЩИЙ УРОВЕНЬ.</span></h1>
+<p class="lead">Некоторые вещи начинаются с одной идеи. Эта страница — маленький портал в то, что ещё только предстоит создать.</p>
+<div class="actions"><button class="btn primary" id="start">Запустить систему ↗</button><button class="btn ghost" id="hint">Что это?</button></div>
+</div>
+</section>
+<section class="section" id="mission">
+<div class="eyebrow">три направления · одна большая история</div>
+<h2>Тут ещё не финальные титры.</h2>
+<p class="sub">У каждой большой задумки есть первый шаг. У каждого прототипа — шанс стать чем-то настоящим. Выбирай любопытство, собирай по кусочкам и не бойся начинать заново.</p>
+<div class="grid">
+<article class="tile" style="--glow:#ff5364"><div class="num">01 / BUILD</div><h3>Создавать</h3><p>Превращать идеи в работающие вещи. Пусть первая версия будет простой, зато настоящей.</p></article>
+<article class="tile" style="--glow:#8a83ff"><div class="num">02 / EXPLORE</div><h3>Исследовать</h3><p>Проверять необычные технологии, задавать вопросы и находить неожиданные решения.</p></article>
+<article class="tile" style="--glow:#f4c875"><div class="num">03 / PLAY</div><h3>Экспериментировать</h3><p>Пробовать, ошибаться, менять план и снова запускать сборку.</p></article>
+</div>
+</section>
+<section class="panel">
+<div class="eyebrow">последний шаг</div>
+<h2>Открыть послание?</h2>
+<p class="sub" style="margin:0 auto">Система почти готова. Нажми кнопку, чтобы получить сообщение.</p>
+<div class="progress"><span id="bar"></span></div>
+<button class="btn primary" id="unlock">Открыть послание</button>
+<div class="reveal" id="message"><strong>Секрет раскрыт.</strong><br>Тебе не обязательно знать весь маршрут заранее. Достаточно выбрать следующую задачу и довести её до результата. Пусть в новом году будет больше готовых проектов, смелых идей и моментов, когда ты сам удивишься тому, что получилось.<br><br><span style="color:#f4c875">ТВОЯ СЛЕДУЮЩАЯ ГЛАВА УЖЕ НАЧАЛАСЬ.</span></div>
+</section>
+<footer class="footer"><span>MADE FOR THE NEXT CHAPTER ✦</span><span>Собрано из идей, любопытства и кода.</span></footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=s=>document.querySelector(s);
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");setTimeout(()=>el.classList.remove("on"),2300)}
+$("#start").addEventListener("click",()=>{$("#mission").scrollIntoView({behavior:"smooth"});toast("СИСТЕМА ЗАПУЩЕНА")});
+$("#hint").addEventListener("click",()=>toast("Небольшой сюрприз. Листай вниз ✦"));
+$("#unlock").addEventListener("click",()=>{const b=$("#bar");b.style.width="100%";$("#message").classList.add("show");$("#unlock").textContent="Послание открыто ✓";$("#unlock").disabled=true;$("#message").scrollIntoView({behavior:"smooth",block:"center"})});
+let taps=0;document.querySelector(".sig").addEventListener("click",()=>{taps++;if(taps===5){toast("ПАСХАЛКА НАЙДЕНА ✦");document.body.style.setProperty("--gold","#ff8f9b");taps=0}});
+</script>
+</body>
+</html>
